@@ -1,10 +1,10 @@
 import React from 'react'
 import { Text, View } from 'react-native'
 
-export default function otp() {
+export default function settings() {
   return (
     <View>
-      <Text>otp</Text>
+      <Text>settings</Text>
     </View>
   )
 }
